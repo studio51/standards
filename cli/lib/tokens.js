@@ -18,6 +18,7 @@ const STANDARD_LABELS = {
   'app-rails': 'App (Rails)',
   'app-nextjs': 'App (Next.js)',
   'app-swift': 'App (Swift)',
+  'app-go': 'App (Go)',
   tool: 'Tool',
 };
 
@@ -30,6 +31,8 @@ export function deriveStandard(answers) {
   if (['app', 'service'].includes(answers.type) && answers.stack === 'js-react') return 'app-nextjs';
   // A Swift app gets the native flavour of the App standard.
   if (['app', 'service'].includes(answers.type) && answers.stack === 'swift') return 'app-swift';
+  // A Go service gets the Go flavour of the App standard.
+  if (['app', 'service'].includes(answers.type) && answers.stack === 'go') return 'app-go';
   if (['app', 'service'].includes(answers.type)) return 'app-rails';
   if (answers.type === 'tool') return 'tool';
   return 'common';

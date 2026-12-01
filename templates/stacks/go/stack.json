@@ -1,0 +1,5 @@
+{
+  "label": "Go",
+  "detect": ["go.mod"],
+  "agentsSection": "AGENTS.section.md.tmpl"
+}

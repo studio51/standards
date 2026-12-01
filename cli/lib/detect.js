@@ -29,6 +29,10 @@ export function detectStack(dir) {
   )
     return 'swift';
 
+  // Go services: go.mod is definitional, and wins over a package.json beside it
+  // (a Go service with a JavaScript dashboard in an npm workspace is a Go repo).
+  if (has(dir, 'go.mod')) return 'go';
+
   // Rails apps: config/application.rb is definitional. Hotwire if Stimulus
   // controllers, Vite, or importmap are present (JS tooling is the maintainer's
   // choice, so any of the three counts).

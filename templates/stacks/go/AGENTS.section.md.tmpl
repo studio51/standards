@@ -1,0 +1,26 @@
+## Stack: Go
+
+- Install: `go mod download` · Run: `go run ./cmd/<binary> <subcommand>` · Test: `go test ./...`.
+- **Go version policy:** the latest stable Go, declared only in `go.mod`; CI and the
+  Dockerfile read it from there. Never lower it without an issue justifying the why.
+- Before committing: `gofmt -l .` prints nothing, `go vet ./...` and `go test ./...` pass.
+  Integration tests need the `*_TEST_*` database variables documented in `docs/INSTALL.md`.
+- Dependencies: `go get <module>@latest`; `go.mod` records minimum versions and `go.sum`
+  pins them. The standard library first (`net/http`, `log/slog`, `encoding/json/v2`).
+- **Layout:** one binary in `cmd/`, every service a subcommand; everything else in
+  `internal/`, one concern per package; SQL migrations embedded and applied by `migrate`.
+- **Deploy:** Railway, from one multi-stage `Dockerfile`, described as code in
+  `.railway/railway.ts` (`railway config plan`, then `railway config apply`); secrets set
+  with `railway variable set` and kept as `preserve()`.
+
+### Go style
+
+- **Doc comments follow godoc:** they start with the identifier's name, one sentence per
+  line. Parameters follow a blank `//` line as a list (`//   - name: what it is.`), then a
+  `Returns ...` sentence. Struct fields and grouped constants take trailing comments.
+  Group members under `// --- Section ---` dividers. gofmt removes a trailing blank
+  comment line, so Go doc blocks do not end with one.
+- Errors are wrapped with the package name as context
+  (`fmt.Errorf("billing: charge: %w", err)`) and compared with `errors.Is`.
+- `context.Context` is the first parameter of anything that does I/O.
+- Identifiers that cannot be bound as SQL parameters are validated before they are quoted.

@@ -1,0 +1,12 @@
+# Studio51 · go
+.DS_Store
+*.log
+/bin/
+/dist/
+/.local/
+coverage.out
+*.test
+.env
+.env.*
+!.env.example
+node_modules/

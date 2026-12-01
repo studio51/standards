@@ -1,0 +1,30 @@
+name: CI
+on:
+  push:
+    branches: [develop, main, master]
+  pull_request:
+jobs:
+  go:
+    name: Go (fmt, vet, test)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      # The Go version lives only in go.mod.
+      - uses: actions/setup-go@v7
+        with:
+          go-version-file: go.mod
+      - name: gofmt
+        run: |
+          unformatted=$(gofmt -l .)
+          if [ -n "$unformatted" ]; then echo "Run gofmt -w on:"; echo "$unformatted"; exit 1; fi
+      - run: go vet ./...
+      # Add the repo's databases as service containers and their *_TEST_* variables here,
+      # so the integration tests run too.
+      - run: go test -race ./...
+
+  image:
+    name: Docker image
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - run: docker build .

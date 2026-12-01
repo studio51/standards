@@ -37,8 +37,8 @@ Options:
   --tagline <text>       one-line tagline for the README
   --description <text>   short paragraph for the README/AGENTS
   --type <type>          library | app | plugin | tool | service
-  --stack <stack>        js-vanilla | js-react | rails | rails-hotwire | ruby-gem | python | swift (default: detected)
-  --standard <slug>      common | api-gem | app-rails | app-nextjs | app-swift | tool (default: derived from name/type/stack)
+  --stack <stack>        js-vanilla | js-react | rails | rails-hotwire | ruby-gem | python | swift | go (default: detected)
+  --standard <slug>      common | api-gem | app-rails | app-nextjs | app-swift | app-go | tool (default: derived from name/type/stack)
   --addons <list>        comma-separated, e.g. docker,demo
   --license <license>    MIT | Apache-2.0 | Proprietary (default: from config)
   --visibility <vis>     public | private (default: detected/config)
@@ -135,7 +135,7 @@ async function main() {
   const standard =
     f.standard ||
     (await ask(
-      'Standard [common|api-gem|app-rails|app-nextjs|app-swift|tool]',
+      'Standard [common|api-gem|app-rails|app-nextjs|app-swift|app-go|tool]',
       known.standard || deriveStandard({ name, type, stack })
     ));
   const tagline = f.tagline || (await ask('Tagline', known.tagline || ''));

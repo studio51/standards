@@ -19,6 +19,7 @@ const LABEL_TO_SLUG = {
   'app (rails)': 'app-rails',
   'app (next.js)': 'app-nextjs',
   'app (swift)': 'app-swift',
+  'app (go)': 'app-go',
   tool: 'tool',
 };
 const TYPE_FOR_STANDARD = {
@@ -26,6 +27,7 @@ const TYPE_FOR_STANDARD = {
   'app-rails': 'app',
   'app-nextjs': 'app',
   'app-swift': 'app',
+  'app-go': 'app',
   tool: 'tool',
 };
 

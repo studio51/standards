@@ -15,7 +15,7 @@ standards/
 ├── templates/
 │   ├── common/             # stack-agnostic files (always applied), incl. README + docs/
 │   ├── licenses/           # MIT, Apache-2.0, Proprietary
-│   └── stacks/             # js-vanilla, js-react, rails, rails-hotwire, ruby-gem, python, swift, docker, demo
+│   └── stacks/             # js-vanilla, js-react, rails, rails-hotwire, ruby-gem, python, swift, go, docker, demo
 ├── rubocop-studio51/       # the house RuboCop cops every Ruby repo loads
 └── cli/                    # the Node scaffolder (npx @studio51/create): create, update, settings
 ```
