@@ -29,6 +29,7 @@ that haven't migrated yet.
 | [App (Rails)](standards/app-rails/v2/STANDARD.md) | v2 | active |
 | [App (Next.js)](standards/app-nextjs/v2/STANDARD.md) | v2 | active |
 | [App (Swift)](standards/app-swift/v2/STANDARD.md) | v2 | active |
+| [App (Go)](standards/app-go/v1/STANDARD.md) | v1 | active |
 | [Tool](standards/tool/v1/STANDARD.md) | v1 | draft |
 
 ### Repository registry
@@ -52,6 +53,7 @@ that haven't migrated yet.
 | [snapshield-marketing](https://github.com/studio51/snapshield-marketing) | app-nextjs | v1 → v2 ([#8](https://github.com/studio51/snapshield-marketing/pull/8)) | active | Snapshield marketing site (Next.js) |
 | [snapshield-studio](https://github.com/studio51/snapshield-studio) | app-rails | v1 → v2 ([#30](https://github.com/studio51/snapshield-studio/pull/30)) | active | Snapshield admin dashboard + JSON API (Rails 8 · Hotwire · Avo) |
 | [standards](https://github.com/studio51/standards) | common | v2 | active | this repo, defines the standards |
+| [sensorium](https://github.com/studio51/sensorium) | app-go | v1 | active | uptime, logs, errors, tracing, analytics and status pages for every Studio51 app; reference implementation for the App (Go) standard |
 | [story-teller](https://github.com/studio51/story-teller) | app-rails | v1 → v2 ([#57](https://github.com/studio51/story-teller/pull/57)) | active | children's picture books, read aloud (Rails 8 JSON API · React SPA); adopted in studio51/story-teller#3 |
 | [symbology](https://github.com/studio51/symbology) | common | v1 → v2 ([#2](https://github.com/studio51/symbology/pull/2)) | active |  |
 | [trailblazer](https://github.com/studio51/trailblazer) | common | - → v2 ([#5](https://github.com/studio51/trailblazer/pull/5)) | active |  |
