@@ -20,8 +20,9 @@
 
 ## Files
 
-- Names are kebab-case and match the export: `release-publisher.js` exports
-  `ReleasePublisher`.
+- Names are kebab-case. A class gives its file its name: `release-publisher.js`
+  exports `ReleasePublisher`. Small related functions share a file named after
+  what they are about: `names.js`.
 - Named exports only. A default export is for tools that insist on one.
 - Imports come in three groups: Node (`node:` prefix), packages, our own files.
 - Order inside a file: imports, constants, the export, then its private helpers.
@@ -33,6 +34,8 @@ test/<area>/         mirrors src
 ```
 
 ## Service objects
+
+A shortened example:
 
 ```js
 /** Publishes a release that has been previewed. */
@@ -84,13 +87,14 @@ package.json) sets all of this up:
 - **Prettier** owns the formatting: 100 columns, single quotes.
 - **ESLint** owns the rest: the limits from the Code Standard, unused code, and
   the blank line before a function's last statement.
-- **`node --test`** runs the tests.
+- **`node --test`** runs the tests. The pattern keeps it from running the helpers
+  in `test/support/`.
 - `package.json` carries the scripts CI calls:
 
   ```json
   "lint": "eslint . && prettier --check .",
-  "format": "prettier --write . && eslint --fix .",
-  "test": "node --test"
+  "format": "eslint --fix . && prettier --write .",
+  "test": "node --test 'test/**/*.test.js'"
   ```
 
 - CI runs lint and tests on every push. Turning a rule off needs a comment

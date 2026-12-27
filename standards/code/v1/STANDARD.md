@@ -16,7 +16,8 @@
 
 ## Small pieces
 
-- **One job per file.** The file is named after the one thing it exports.
+- **One job per file.** It holds one class, or a few small functions about the
+  same thing, and is named after that.
 - **One job per function.** If its name needs an "and", it is two functions.
 - **Limits:** about 40 lines to a function, 250 to a file, four parameters and
   three levels of nesting. Reaching one is a sign to split, not to squeeze.
