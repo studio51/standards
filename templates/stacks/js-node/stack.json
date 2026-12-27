@@ -1,0 +1,5 @@
+{
+  "label": "Node.js",
+  "detect": ["package.json"],
+  "agentsSection": "AGENTS.section.md.tmpl"
+}

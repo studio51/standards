@@ -69,6 +69,8 @@ export function detectStack(dir) {
       /* ignore */
     }
     if (anyFileMatches(dir, '.jsx') || anyFileMatches(dir, '.tsx')) return 'js-react';
+    // A package with no page of its own is a Node command, server or library.
+    if (!has(dir, 'index.html')) return 'js-node';
   }
   if (anyFileMatches(dir, '.jsx') || anyFileMatches(dir, '.tsx')) return 'js-react';
   if (has(dir, 'index.html') || anyFileMatches(dir, '.js')) return 'js-vanilla';

@@ -34,6 +34,7 @@
   "stacks": [
     "js-vanilla",
     "js-react",
+    "js-node",
     "rails",
     "rails-hotwire",
     "ruby-gem",
