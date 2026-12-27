@@ -31,6 +31,8 @@ that haven't migrated yet.
 | [App (Swift)](standards/app-swift/v2/STANDARD.md) | v2 | active |
 | [App (Go)](standards/app-go/v1/STANDARD.md) | v1 | active |
 | [Tool](standards/tool/v1/STANDARD.md) | v1 | draft |
+| [Code](standards/code/v1/STANDARD.md) | v1 | active |
+| [Code (JavaScript)](standards/code-javascript/v1/STANDARD.md) | v1 | active |
 
 ### Repository registry
 
