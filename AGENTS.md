@@ -35,7 +35,7 @@ org-wide repository registry, which exists **only** in this repo.
 - **Keep the registry honest.** Any repo created, migrated, or archived in the
   `studio51` / `games-directory` orgs gets its row updated in the
   [README](README.md) repository registry.
-- **Ruby is always the latest stable (currently 4.0.9).** Studio51 does not
+- **Ruby is always the latest stable (currently 4.0.10).** Studio51 does not
   maintain older Rubies (we stay within ~2 patch/minor releases of upstream);
   the number lives only in the stack templates' `.ruby-version` /
   `.tool-versions`, and CI reads it from there. Never lower a pin or
