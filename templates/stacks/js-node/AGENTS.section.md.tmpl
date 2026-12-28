@@ -7,6 +7,8 @@
   does, collaborators through the constructor, one public method, `call`.
 - **Limits**, enforced by ESLint: 40 lines to a function, 250 to a file, four
   parameters, three levels of nesting.
+- **One property to a line** in any object with two or more written-out values, or
+  another object in it. `npm run format` does it.
 - **JSDoc** on every export: a sentence, then `@param` and `@returns`. Inside a
   function, comment the reason and never the mechanics.
 - Tests use `node:test` and mirror `src/`.

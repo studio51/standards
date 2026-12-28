@@ -85,8 +85,9 @@ export class ReleasePublisher {
 package.json) sets all of this up:
 
 - **Prettier** owns the formatting: 100 columns, single quotes.
-- **ESLint** owns the rest: the limits from the Code Standard, unused code, and
-  the blank line before a function's last statement.
+- **ESLint** owns the rest: the limits from the Code Standard, unused code, the
+  blank line before a function's last statement, and one property to a line.
+  Prettier keeps an object the way it was typed, so it can't do that last one.
 - **`node --test`** runs the tests. The pattern keeps it from running the helpers
   in `test/support/`.
 - `package.json` carries the scripts CI calls:
