@@ -39,6 +39,33 @@ method on something else:
 
 A value worked out from other values needs no class. Keep it a function.
 
+## Layout
+
+- **Don't save lines.** Room makes code easier to read, and lines cost nothing.
+- **One property to a line.** An object, hash, dictionary or JSON literal opens up
+  once it has two or more written-out values, or another object in it. So does
+  every object inside it that has as much to say.
+- One that only passes names along, or sets a single thing, stays on one line.
+
+```js
+// good
+const options = {
+  replace: {
+    type: 'string',
+    default: '',
+  },
+  yes: {
+    type: 'boolean',
+    default: false,
+  },
+};
+
+const services = { platform, library };
+
+// bad
+const options = { replace: { type: 'string', default: '' }, yes: { type: 'boolean', default: false } };
+```
+
 ## Names
 
 - Whole words: `release`, not `rel`. The usual short ones are fine (`id`, `url`).
