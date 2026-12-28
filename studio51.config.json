@@ -24,7 +24,8 @@
     "tool": "v1",
     "app-go": "v1",
     "code": "v1",
-    "code-javascript": "v1"
+    "code-javascript": "v1",
+    "code-typescript": "v1"
   },
   "licenses": [
     "MIT",
@@ -35,6 +36,7 @@
     "js-vanilla",
     "js-react",
     "js-node",
+    "typescript",
     "rails",
     "rails-hotwire",
     "ruby-gem",

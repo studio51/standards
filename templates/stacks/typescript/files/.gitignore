@@ -1,0 +1,9 @@
+# Studio51 · typescript
+.DS_Store
+*.log
+node_modules/
+coverage/
+dist/
+.env
+.env.*
+!.env.example

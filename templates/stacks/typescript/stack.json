@@ -1,0 +1,5 @@
+{
+  "label": "TypeScript",
+  "detect": ["tsconfig.json"],
+  "agentsSection": "AGENTS.section.md.tmpl"
+}

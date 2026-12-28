@@ -91,7 +91,7 @@ options, and the run reports the missing ruleset.
 | --- | --- |
 | `--name` | project / repo name (default: detected) |
 | `--type` | library, app, plugin, tool, service |
-| `--stack` | js-vanilla, js-react, js-node, rails, rails-hotwire, ruby-gem, python, swift, go (default: detected) |
+| `--stack` | js-vanilla, js-react, js-node, typescript, rails, rails-hotwire, ruby-gem, python, swift, go (default: detected) |
 | `--addons` | comma-separated, e.g. `docker` |
 | `--license` | MIT, Apache-2.0, Proprietary |
 | `--visibility` | public, private |
@@ -104,6 +104,6 @@ options, and the run reports the missing ruleset.
 
 ## Stacks
 
-`js-vanilla`, `js-react`, `js-node`, `rails`, `rails-hotwire`, `ruby-gem`, `python`, `swift`, `go`,
+`js-vanilla`, `js-react`, `js-node`, `typescript`, `rails`, `rails-hotwire`, `ruby-gem`, `python`, `swift`, `go`,
 plus the `docker` and `demo` add-ons. The stack auto-detects from the target repo's files; override it
 with `--stack`.

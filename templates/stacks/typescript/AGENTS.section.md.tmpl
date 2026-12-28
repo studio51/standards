@@ -1,0 +1,17 @@
+## Stack: TypeScript
+
+- Install: `npm install` · Test: `npm test` · Types: `npm run typecheck` · Lint: `npm run lint` · Format: `npm run format`
+  (or the same with `pnpm`, when there is a `pnpm-lock.yaml`).
+- Code follows the [TypeScript Code Standard](https://github.com/studio51/standards/blob/main/standards/code-typescript/v1/STANDARD.md):
+  `strict` types, no `any`, named exports, one job per file.
+- **Service objects** for work with more than one step: a class named after what it
+  does, collaborators through the constructor, one public method, `call`.
+- **Limits**, enforced by ESLint: 40 lines to a function, 250 to a file, four
+  parameters, three levels of nesting.
+- **One property to a line** in any object with two or more written-out values, or
+  another object in it. `npm run format` does it.
+- **TSDoc** on every export: a sentence, then `@param` and `@returns` without types.
+  Inside a function, comment the reason and never the mechanics.
+- **`eslint-suppressions.json`**, where there is one, lists what was over the limits
+  before the standard came. Never add to it. After fixing something on it, run
+  `npx eslint . --prune-suppressions`.
