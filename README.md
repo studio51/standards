@@ -31,6 +31,8 @@ that haven't migrated yet.
 | [App (Swift)](standards/app-swift/v2/STANDARD.md) | v2 | active |
 | [App (Go)](standards/app-go/v1/STANDARD.md) | v1 | active |
 | [Tool](standards/tool/v1/STANDARD.md) | v1 | draft |
+| [Code](standards/code/v1/STANDARD.md) | v1 | active |
+| [Code (JavaScript)](standards/code-javascript/v1/STANDARD.md) | v1 | active |
 
 ### Repository registry
 
@@ -49,6 +51,7 @@ that haven't migrated yet.
 | [observatory](https://github.com/studio51/observatory) | common | v1 → v2 ([#2](https://github.com/studio51/observatory/pull/2)) | active |  |
 | [orbit](https://github.com/studio51/orbit) | common | - → v2 ([#10](https://github.com/studio51/orbit/pull/10)) | active |  |
 | [pub-crawler](https://github.com/studio51/pub-crawler) | app-rails | v1 → v2 ([#31](https://github.com/studio51/pub-crawler/pull/31)) | active |  |
+| [publisher](https://github.com/studio51/publisher) | tool | v1 | active | MCP server that publishes releases to Studio51 Music; reference implementation for the JavaScript Code Standard |
 | [snapshield-ios](https://github.com/studio51/snapshield-ios) | app-swift | v1 → v2 ([#6](https://github.com/studio51/snapshield-ios/pull/6)) | active | SwiftUI iOS app; reference implementation for the App (Swift) standard |
 | [snapshield-marketing](https://github.com/studio51/snapshield-marketing) | app-nextjs | v1 → v2 ([#8](https://github.com/studio51/snapshield-marketing/pull/8)) | active | Snapshield marketing site (Next.js) |
 | [snapshield-studio](https://github.com/studio51/snapshield-studio) | app-rails | v1 → v2 ([#30](https://github.com/studio51/snapshield-studio/pull/30)) | active | Snapshield admin dashboard + JSON API (Rails 8 · Hotwire · Avo) |

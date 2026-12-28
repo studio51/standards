@@ -19,6 +19,8 @@ const STANDARD_LABELS = {
   'app-nextjs': 'App (Next.js)',
   'app-swift': 'App (Swift)',
   'app-go': 'App (Go)',
+  code: 'Code',
+  'code-javascript': 'JavaScript Code',
   tool: 'Tool',
 };
 

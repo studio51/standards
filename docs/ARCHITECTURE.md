@@ -8,14 +8,14 @@
 standards/
 ├── README.md               # Navigation + standards index + org-wide repository registry
 ├── standards/              # the versioned standards themselves
-│   └── <slug>/<version>/STANDARD.md   # common, api-gem, app-*, tool: v1, v2, …
+│   └── <slug>/<version>/STANDARD.md   # common, code*, api-gem, app-*, tool: v1, v2, …
 ├── studio51.config.json    # org-wide defaults (name, author, email, standards, licenses, stacks)
 ├── schema/                 # JSON Schema for studio51.config.json
 ├── TOKENS.md               # the {{TOKEN}} system used by every template
 ├── templates/
 │   ├── common/             # stack-agnostic files (always applied), incl. README + docs/
 │   ├── licenses/           # MIT, Apache-2.0, Proprietary
-│   └── stacks/             # js-vanilla, js-react, rails, rails-hotwire, ruby-gem, python, swift, go, docker, demo
+│   └── stacks/             # js-vanilla, js-react, js-node, rails, rails-hotwire, ruby-gem, python, swift, go, docker, demo
 ├── rubocop-studio51/       # the house RuboCop cops every Ruby repo loads
 └── cli/                    # the Node scaffolder (npx @studio51/create): create, update, settings
 ```

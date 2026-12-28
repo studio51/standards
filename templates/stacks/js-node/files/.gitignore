@@ -1,0 +1,8 @@
+# Studio51 · js-node
+.DS_Store
+*.log
+node_modules/
+coverage/
+.env
+.env.*
+!.env.example

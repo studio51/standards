@@ -40,10 +40,12 @@ const studio51 = {
 
         function check(block) {
           const stmts = block.body;
+
           if (stmts.length < 2) return;
 
           const last = stmts[stmts.length - 1];
           const prev = stmts[stmts.length - 2];
+
           if (isSetup(last) && isSetup(prev)) return;
 
           // Separate only when directly adjacent (gap of one line). A gap of 0
@@ -82,6 +84,19 @@ export default [
     languageOptions: { ecmaVersion: 'latest', sourceType: 'module' },
     plugins: { studio51 },
     rules: {
+      // The Code Standard's limits. Reaching one means split, not squeeze.
+      complexity: ['error', 10],
+      'max-depth': ['error', 3],
+      'max-lines': ['error', { max: 250, skipBlankLines: true, skipComments: true }],
+      'max-lines-per-function': ['error', { max: 40, skipBlankLines: true, skipComments: true }],
+      'max-params': ['error', 4],
+
+      eqeqeq: 'error',
+      'no-unused-vars': ['error', { argsIgnorePattern: '^_', ignoreRestSiblings: true }],
+      'no-var': 'error',
+      'object-shorthand': 'error',
+      'prefer-const': 'error',
+
       'studio51/empty-line-before-trailing-expression': 'error',
 
       // Blank line between every class member.

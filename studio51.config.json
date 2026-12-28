@@ -22,7 +22,9 @@
     "app-nextjs": "v2",
     "app-swift": "v2",
     "tool": "v1",
-    "app-go": "v1"
+    "app-go": "v1",
+    "code": "v1",
+    "code-javascript": "v1"
   },
   "licenses": [
     "MIT",
@@ -32,6 +34,7 @@
   "stacks": [
     "js-vanilla",
     "js-react",
+    "js-node",
     "rails",
     "rails-hotwire",
     "ruby-gem",

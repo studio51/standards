@@ -1,0 +1,12 @@
+## Stack: Node.js
+
+- Install: `npm install` · Test: `npm test` · Lint: `npm run lint` · Format: `npm run format`.
+- Code follows the [JavaScript Code Standard](https://github.com/studio51/standards/blob/main/standards/code-javascript/v1/STANDARD.md):
+  ES modules, no build step, named exports, one job per file.
+- **Service objects** for work with more than one step: a class named after what it
+  does, collaborators through the constructor, one public method, `call`.
+- **Limits**, enforced by ESLint: 40 lines to a function, 250 to a file, four
+  parameters, three levels of nesting.
+- **JSDoc** on every export: a sentence, then `@param` and `@returns`. Inside a
+  function, comment the reason and never the mechanics.
+- Tests use `node:test` and mirror `src/`.
