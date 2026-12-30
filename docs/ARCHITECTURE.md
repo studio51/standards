@@ -8,7 +8,7 @@
 standards/
 ├── README.md               # Navigation + standards index + org-wide repository registry
 ├── standards/              # the versioned standards themselves
-│   └── <slug>/<version>/STANDARD.md   # common, code*, api-gem, app-*, tool: v1, v2, …
+│   └── <slug>/<version>/STANDARD.md   # common, code*, database-migrations, api-gem, app-*, tool: v1, v2, …
 ├── studio51.config.json    # org-wide defaults (name, author, email, standards, licenses, stacks)
 ├── schema/                 # JSON Schema for studio51.config.json
 ├── TOKENS.md               # the {{TOKEN}} system used by every template

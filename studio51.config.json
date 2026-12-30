@@ -24,7 +24,8 @@
     "tool": "v1",
     "app-go": "v1",
     "code": "v1",
-    "code-javascript": "v1"
+    "code-javascript": "v1",
+    "database-migrations": "v1"
   },
   "licenses": [
     "MIT",

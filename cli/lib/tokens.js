@@ -21,6 +21,7 @@ const STANDARD_LABELS = {
   'app-go': 'App (Go)',
   code: 'Code',
   'code-javascript': 'JavaScript Code',
+  'database-migrations': 'Database Migrations',
   tool: 'Tool',
 };
 
