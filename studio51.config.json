@@ -26,6 +26,7 @@
     "code": "v1",
     "code-javascript": "v1",
     "code-typescript": "v1"
+    "database-migrations": "v1"
   },
   "licenses": [
     "MIT",

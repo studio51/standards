@@ -57,6 +57,12 @@ at the end of this file says otherwise, it wins.
   moves them.
 - **Deployment:** apps deploy on Railway, configured by `railway.json` and
   environment variables; nothing persistent lives on the container's disk.
+- **Migrations:** a deploy changes the database's schema, never its data, and never
+  waits for anything slow. A backfill, or any other change to rows, is a task of its
+  own that is started once the release is live, works in small batches, and can be
+  stopped and run again. A release's migrations take under a minute together on
+  production's data; a slower schema change runs outside the deploy
+  ([Database Migrations Standard](https://github.com/studio51/standards/blob/main/standards/database-migrations/v1/STANDARD.md)).
 - **Cloudflare & R2:** Cloudflare runs the domain, CDN and storage. Persistent
   files go to this app's own R2 bucket, filed in a folder tree a person can
   browse (`<area>/<owner>/<record>/<role>-<suffix>.<ext>`), never flat random
@@ -101,6 +107,7 @@ Work is not finished until it leaves nothing behind.
 - [ ] `CHANGELOG.md` updated (if user-facing)
 - [ ] No secrets or large generated artifacts committed
 - [ ] README and `docs/` still accurate for any behaviour you changed
+- [ ] New migrations (if any) are quick and change the schema only; a backfill is a task of its own
 - [ ] Every commit signed by the owner, Conventional and meaningful, with no co-author or AI attribution
 - [ ] Everything pushed to the integration branch
 - [ ] Every worktree you created removed, every local branch you created deleted

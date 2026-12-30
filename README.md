@@ -34,6 +34,7 @@ that haven't migrated yet.
 | [Code](standards/code/v1/STANDARD.md) | v1 | active |
 | [Code (JavaScript)](standards/code-javascript/v1/STANDARD.md) | v1 | active |
 | [Code (TypeScript)](standards/code-typescript/v1/STANDARD.md) | v1 | active |
+| [Database Migrations](standards/database-migrations/v1/STANDARD.md) | v1 | active |
 
 ### Repository registry
 

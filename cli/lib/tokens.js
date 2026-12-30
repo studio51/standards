@@ -22,6 +22,7 @@ const STANDARD_LABELS = {
   code: 'Code',
   'code-javascript': 'JavaScript Code',
   'code-typescript': 'TypeScript Code',
+  'database-migrations': 'Database Migrations',
   tool: 'Tool',
 };
 
