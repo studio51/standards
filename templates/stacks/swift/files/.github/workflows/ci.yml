@@ -9,7 +9,8 @@ jobs:
     runs-on: macos-latest
     steps:
       - uses: actions/checkout@v7
-      # SwiftLint ships preinstalled on GitHub macOS runners.
+      # SwiftLint is no longer preinstalled on GitHub's macOS runners.
+      - run: command -v swiftlint || brew install swiftlint
       - run: swiftlint --strict
 
   build-test:

@@ -33,6 +33,7 @@ that haven't migrated yet.
 | [Tool](standards/tool/v1/STANDARD.md) | v1 | draft |
 | [Code](standards/code/v1/STANDARD.md) | v1 | active |
 | [Code (JavaScript)](standards/code-javascript/v1/STANDARD.md) | v1 | active |
+| [Code (TypeScript)](standards/code-typescript/v1/STANDARD.md) | v1 | active |
 | [Database Migrations](standards/database-migrations/v1/STANDARD.md) | v1 | active |
 
 ### Repository registry
@@ -47,21 +48,38 @@ that haven't migrated yet.
 
 | Repository | Standard | Version | Status | Notes |
 |---|---|---|---|---|
+| [activerecord-xa](https://github.com/studio51/activerecord-xa) | api-gem | v2 | active | keeps a full README, by choice |
+| [backseat-captain.ios](https://github.com/studio51/backseat-captain.ios) | app-swift | v2 | active |  |
+| [boxing-day](https://github.com/studio51/boxing-day) | common | - → v2 ([#9](https://github.com/studio51/boxing-day/pull/9)) | active |  |
+| [director51](https://github.com/studio51/director51) | app-go | - → v1 ([#13](https://github.com/studio51/director51/pull/13)) | active |  |
+| [dulybooked](https://github.com/studio51/dulybooked) | app-rails | v2 | active |  |
+| [dulybooked.android](https://github.com/studio51/dulybooked.android) | common | v2 | active |  |
+| [dulybooked.ios](https://github.com/studio51/dulybooked.ios) | app-swift | v2 | active |  |
+| [enchantio.ios](https://github.com/studio51/enchantio.ios) | app-swift | v2 | active |  |
 | [jamcd](https://github.com/studio51/jamcd) | app-rails | v1 → v2 ([#32](https://github.com/studio51/jamcd/pull/32)) | active |  |
+| [lottly.ios](https://github.com/studio51/lottly.ios) | app-swift | - → v2 ([#4](https://github.com/studio51/lottly.ios/pull/4)) | active |  |
 | [lottly.web](https://github.com/studio51/lottly.web) | app-rails | v1 → v2 ([#24](https://github.com/studio51/lottly.web/pull/24)) | active |  |
+| [music](https://github.com/studio51/music) | app-rails | - → v2 ([#132](https://github.com/studio51/music/pull/132)) | active |  |
 | [observatory](https://github.com/studio51/observatory) | common | v1 → v2 ([#2](https://github.com/studio51/observatory/pull/2)) | active |  |
 | [orbit](https://github.com/studio51/orbit) | common | - → v2 ([#10](https://github.com/studio51/orbit/pull/10)) | active |  |
 | [pub-crawler](https://github.com/studio51/pub-crawler) | app-rails | v1 → v2 ([#31](https://github.com/studio51/pub-crawler/pull/31)) | active |  |
 | [publisher](https://github.com/studio51/publisher) | tool | v1 | active | MCP server that publishes releases to Studio51 Music; reference implementation for the JavaScript Code Standard |
+| [roadtrip](https://github.com/studio51/roadtrip) | app-nextjs | v2 | active |  |
+| [sensorium](https://github.com/studio51/sensorium) | app-go | v1 | active | uptime, logs, errors, tracing, analytics and status pages for every Studio51 app; reference implementation for the App (Go) standard |
 | [snapshield-ios](https://github.com/studio51/snapshield-ios) | app-swift | v1 → v2 ([#6](https://github.com/studio51/snapshield-ios/pull/6)) | active | SwiftUI iOS app; reference implementation for the App (Swift) standard |
 | [snapshield-marketing](https://github.com/studio51/snapshield-marketing) | app-nextjs | v1 → v2 ([#8](https://github.com/studio51/snapshield-marketing/pull/8)) | active | Snapshield marketing site (Next.js) |
 | [snapshield-studio](https://github.com/studio51/snapshield-studio) | app-rails | v1 → v2 ([#30](https://github.com/studio51/snapshield-studio/pull/30)) | active | Snapshield admin dashboard + JSON API (Rails 8 · Hotwire · Avo) |
+| [stage](https://github.com/studio51/stage) | app-rails | - → v2 ([#24](https://github.com/studio51/stage/pull/24)) | active |  |
 | [standards](https://github.com/studio51/standards) | common | v2 | active | this repo, defines the standards |
-| [sensorium](https://github.com/studio51/sensorium) | app-go | v1 | active | uptime, logs, errors, tracing, analytics and status pages for every Studio51 app; reference implementation for the App (Go) standard |
 | [story-teller](https://github.com/studio51/story-teller) | app-rails | v1 → v2 ([#57](https://github.com/studio51/story-teller/pull/57)) | active | children's picture books, read aloud (Rails 8 JSON API · React SPA); adopted in studio51/story-teller#3 |
 | [symbology](https://github.com/studio51/symbology) | common | v1 → v2 ([#2](https://github.com/studio51/symbology/pull/2)) | active |  |
+| [thriftrun.ios](https://github.com/studio51/thriftrun.ios) | app-swift | v2 | active |  |
+| [thriftrun.web](https://github.com/studio51/thriftrun.web) | app-go | v1 | active |  |
 | [trailblazer](https://github.com/studio51/trailblazer) | common | - → v2 ([#5](https://github.com/studio51/trailblazer/pull/5)) | active |  |
+| [trailer](https://github.com/studio51/trailer) | tool | v1 | active |  |
+| [visualizer](https://github.com/studio51/visualizer) | common | - → v2 ([#58](https://github.com/studio51/visualizer/pull/58)) | active | reference implementation for the TypeScript Code Standard |
 | [vladthe.dev](https://github.com/studio51/vladthe.dev) | app-nextjs | v1 → v2 ([#42](https://github.com/studio51/vladthe.dev/pull/42)) | active | personal site (vladthe.dev); reference implementation for the App (Next.js) standard; formerly `radulescuvlad.dev` |
+| [wave51-app](https://github.com/studio51/wave51-app) | app-swift | - → v2 ([#5](https://github.com/studio51/wave51-app/pull/5)) | active |  |
 | [waypoint](https://github.com/studio51/waypoint) | common | v1 → v2 ([#2](https://github.com/studio51/waypoint/pull/2)) | active |  |
 | [website](https://github.com/studio51/website) | app-rails | v1 → v2 ([#28](https://github.com/studio51/website/pull/28)) | active |  |
 | [bettersheets](https://github.com/studio51/bettersheets) | none | - | active | fork |
@@ -76,21 +94,16 @@ that haven't migrated yet.
 | [gridlecss](https://github.com/studio51/gridlecss) | none | - | active |  |
 | [little-days-out](https://github.com/studio51/little-days-out) | none | - | active |  |
 | [lottly.android](https://github.com/studio51/lottly.android) | none | - | active |  |
-| [lottly.ios](https://github.com/studio51/lottly.ios) | none | - | active |  |
-| [music](https://github.com/studio51/music) | none | - | active |  |
 | [nina](https://github.com/studio51/nina) | none | - | active |  |
 | [parser](https://github.com/studio51/parser) | none | - | active |  |
 | [reforge.app](https://github.com/studio51/reforge.app) | none | - | active |  |
 | [sentinel](https://github.com/studio51/sentinel) | none | - | active |  |
 | [sixideas-app](https://github.com/studio51/sixideas-app) | none | - | active |  |
-| [stage](https://github.com/studio51/stage) | none | - | active |  |
 | [temp-homey-app](https://github.com/studio51/temp-homey-app) | none | - | active |  |
 | [thronebound](https://github.com/studio51/thronebound) | none | - | active |  |
 | [tibby.js](https://github.com/studio51/tibby.js) | none | - | active |  |
 | [tippy](https://github.com/studio51/tippy) | none | - | active |  |
 | [tool.jwgbs](https://github.com/studio51/tool.jwgbs) | none | - | active | formerly `tool-jwgbs-scaffold` |
-| [visualizer](https://github.com/studio51/visualizer) | none | - | active |  |
-| [wave51-app](https://github.com/studio51/wave51-app) | none | - | active |  |
 | [web-bwardelectrical](https://github.com/studio51/web-bwardelectrical) | none | - | active |  |
 | [web-goprintanddesign](https://github.com/studio51/web-goprintanddesign) | none | - | active |  |
 | [web-gridlecss](https://github.com/studio51/web-gridlecss) | none | - | active |  |

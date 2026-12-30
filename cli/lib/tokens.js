@@ -21,6 +21,7 @@ const STANDARD_LABELS = {
   'app-go': 'App (Go)',
   code: 'Code',
   'code-javascript': 'JavaScript Code',
+  'code-typescript': 'TypeScript Code',
   'database-migrations': 'Database Migrations',
   tool: 'Tool',
 };
@@ -36,6 +37,8 @@ export function deriveStandard(answers) {
   if (['app', 'service'].includes(answers.type) && answers.stack === 'swift') return 'app-swift';
   // A Go service gets the Go flavour of the App standard.
   if (['app', 'service'].includes(answers.type) && answers.stack === 'go') return 'app-go';
+  // A TypeScript app without React has no App standard of its own.
+  if (['app', 'service'].includes(answers.type) && answers.stack === 'typescript') return 'common';
   if (['app', 'service'].includes(answers.type)) return 'app-rails';
   if (answers.type === 'tool') return 'tool';
   return 'common';

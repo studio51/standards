@@ -3,7 +3,8 @@
 > How we write code, in any language. Extends the
 > [Common Standard v2](../../common/v2/STANDARD.md), whose "Code documentation"
 > rules apply in full. Each language adds its own document:
-> [JavaScript](../../code-javascript/v1/STANDARD.md).
+> [JavaScript](../../code-javascript/v1/STANDARD.md),
+> [TypeScript](../../code-typescript/v1/STANDARD.md).
 
 ## Keep it simple
 
@@ -100,3 +101,16 @@ const options = { replace: { type: 'string', default: '' }, yes: { type: 'boolea
 - A test's name is a sentence saying what is true: "a cover added later is
   uploaded".
 - No network and no shared state. A test makes what it needs and clears it away.
+
+## Bringing existing code up to it
+
+- **Format it once, in a commit of its own** that changes nothing else, and list that
+  commit in `.git-blame-ignore-revs`.
+- **Don't rewrite what works.** What is over the limits goes in the linter's own list
+  (`eslint-suppressions.json`, `.rubocop_todo.yml`, SwiftLint's baseline), so CI is
+  green today and strict about anything new.
+- **Let the tool fix only what can't change meaning.** Imports, commas and spacing are
+  safe. Rules that rewrite logic, such as SwiftLint's `empty_count`, are not: check that
+  the code still compiles to the same thing.
+- **That list only gets shorter.** Fix what is on it when you are changing that code
+  anyway.
